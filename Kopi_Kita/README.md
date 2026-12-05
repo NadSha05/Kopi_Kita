@@ -20,7 +20,7 @@ lib/
     ├── halaman_pesan.dart
     ├── halaman_struk.dart
     ├── visi_misi.dart
-    ├── menu_favorit.dart
+    ├── menu.dart
     ├── promo.dart
     └── detail_info.dart
 ```
